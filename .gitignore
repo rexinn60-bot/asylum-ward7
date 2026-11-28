@@ -1,0 +1,9 @@
+/target
+/build
+/preview
+/verify
+/shots
+/dist
+*.ppm
+*.o
+/tools/lrrun

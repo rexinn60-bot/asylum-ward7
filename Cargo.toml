@@ -1,0 +1,26 @@
+[package]
+name = "asylum-escape"
+version = "0.1.0"
+edition = "2021"
+authors = ["you"]
+description = "ASYLUM WARD 7 - pseudo-3D horror escape for Game Boy Advance"
+
+[lib]
+name = "asylum"
+path = "src/lib.rs"
+
+[[bin]]
+name = "asylum"
+path = "src/bin/asylum.rs"
+
+[[bin]]
+name = "preview"
+path = "src/bin/preview.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+overflow-checks = false
+debug = false
